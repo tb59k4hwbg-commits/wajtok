@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "WAJTOK",
+    "slug": "wajtok-app-2026",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wajdi08.wajtok"
+    },
+    "android": {
+      "package": "com.wajdi08.wajtok"
+    }
+  }
+}
